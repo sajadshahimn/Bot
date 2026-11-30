@@ -1,0 +1,25 @@
+{
+  "name": "tg-music-guard-railway",
+  "version": "2.1.0",
+  "description": "Pro Lightweight Node.js Telegram Voice Chat Music Player (multi-source + playlists + audio filters) & Offline Anti-NSFW / Anti-Link / Anti-Flood Group Guard for Railway + PostgreSQL",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "gen-session": "node scripts/gen-session.js",
+    "test:core": "node scripts/test-core.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.22.0",
+    "dotenv": "^16.4.7",
+    "grammy": "^1.34.0",
+    "nsfwjs": "^4.2.0",
+    "ntgcalls": "latest",
+    "pg": "^8.13.1",
+    "sharp": "^0.33.5",
+    "telegram": "^2.26.22"
+  }
+}
